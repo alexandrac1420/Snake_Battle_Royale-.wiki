@@ -1,6 +1,10 @@
 # Snake Battle Royale Wiki
 
 ---
+## Author 
+
+Alexandra Cortés Tovar 
+
 
 ## Summary
 
