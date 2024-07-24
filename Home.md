@@ -39,56 +39,168 @@ Many traditional Snake games do not allow player interaction. This multiplayer v
 
 ### User Registration
 
-**AS A** new user,  
-**I WANT** to register on the platform,  
-**SO THAT** I can access and play Snake Battle Royale.
-
-- **Acceptance Criteria:**
-  - The user must be able to register with an email and password.
+1. **Register with Username and Password**
+    - **As** a new user,
+    - **I want** to enter my username,
+    - **So that** I can register on the platform.
+    
+    ---
+    
+    - **As** a new user,
+    - **I want** to enter a password,
+    - **So that** I can protect my account.
+    
+    ---
+    
+    - **As** a new user,
+    - **I want** to submit the registration form,
+    - **So that** I can complete the registration process.
+   
 
 ### Login
 
-**AS A** player,  
-**I WANT** to log into the platform,  
-**SO THAT** I can access my account and play.
-
-- **Acceptance Criteria:**
-  - The user must be able to log in with their email and password.
-  - The system must validate the credentials and allow access to the account.
+1. **Login with Username and Password**
+    - **As** a player,
+    - **I want** to enter my username,
+    - **So that** I can log into the platform.
+    
+    ---
+    
+    - **As** a player,
+    - **I want** to enter my password,
+    - **So that** I can access my account securely.
+    
+    ---
+    
+    - **As** a player,
+    - **I want** to submit the login form,
+    - **So that** I can authenticate on the platform.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** to validate the username and password,
+    - **So that** I can ensure the credentials are correct.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** redirect to the main menu upon successful login,
+    - **So that** I can confirm that the user has logged in correctly.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** to display appropriate error messages for invalid credentials,
+    - **So that** I can inform the user that the credentials are incorrect.
 
 ### Create a Multiplayer Game
 
-**AS A** player,  
-**I WANT** to create a multiplayer game,  
-**SO THAT** I can invite other players and compete in real-time.
+1. **Access Create Game Option**
+    - **As** a player,
+    - **I want** to navigate to the option to create a new multiplayer game from the main menu,
+    - **So that** I can start a new game session with other players.
 
-- **Acceptance Criteria:**
-  - The user must have the option to create a new multiplayer game from the main menu.
-  - The user must be able to configure the game parameters (game name, maximum number of players, available powers, game duration).
-  - Once the game is created, the user must be redirected to the game lobby where they can wait for other players to join.
-  - The user who created the game must have the option to start the game once the minimum number of players is reached.
+    ---
+
+2. **Configure Game Parameters**
+    - **As** a player,
+    - **I want** to enter the game name,
+    - **So that** I can identify my game session.
+    
+    ---
+    
+    - **As** a player,
+    - **I want** to select the maximum number of players,
+    - **So that** I can define how many players can join the game.
+    
+    
+
+3. **Create and Enter Game Lobby**
+    - **As** a player,
+    - **I want** the system to redirect me to the game lobby after creating a game,
+    - **So that** I can wait for other players to join.
+    
+    ---
+    
+    - **As** a player,
+    - **I want** the game lobby to display the game details and a list of players,
+    - **So that** I can see who has joined the game.
+    
+    ---
+    
+    - **As** a player 
+    - **I want** to change my state to ready
+    - **So that** I can begin the game when we are ready.
 
 ### Join Existing Multiplayer Games
 
-**AS A** player,  
-**I WANT** to join existing multiplayer games,  
-**SO THAT** I can compete with other players in real-time.
+1. **Search for Available Games**
+    - **As** a player,
+    - **I want** to navigate to the option to search for available multiplayer games from the main menu,
+    - **So that** I can find games to join.
 
-- **Acceptance Criteria:**
-  - The user must have the option to search for available multiplayer games from the main menu.
-  - The system must display a list of available games with relevant information (game name, current number of players, game status).
-  - The user must be able to select and join a game from the list of available games.
-  - Once joined, the user must be redirected to the game lobby where they can see other players and the preparation status.
-  - The game must start automatically when the minimum number of players is reached or when the game creator decides to start it.
+    ---
+
+2. **Display List of Available Games**
+    - **As** the system,
+    - **I want** to display a list of available games with relevant information 
+    - **So that** players can choose which game to join.
+
+    ---
+
+3. **Select and Join a Game**
+    - **As** a player,
+    - **I want** to select a game from the list,
+    - **So that** I can join an existing game.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** to redirect the player to the game lobby after joining a game,
+    - **So that** they can see the game details and player list.
+    
+    ---
+    
+    - **As** a player,
+    - **I want** the game lobby to display the game details, a list of players, and their preparation status,
+    - **So that** I can know who is ready to play.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** the game to start automatically when the minimum number of players change their state to ready to play
+    - **So that** the game begins at the appropriate time.
 
 ### Special Powers
 
-**AS A** player,  
-**I WANT** to acquire and use special powers during the game,  
-**SO THAT** I can gain advantages over other players.
+1. **Powers Appear on Board**
+    - **As** a player,
+    - **I want** special powers to appear randomly on the board during gameplay,
+    - **So that** I have the opportunity to collect them.
 
-- **Acceptance Criteria:**
-  - Powers must appear randomly on the board.
-  - Players must be able to collect the powers by moving over them.
-  - Each power must have a unique and temporary effect (e.g., increased speed, temporary invulnerability, etc.).
+    ---
 
+2. **Collect Powers**
+    - **As** a player,
+    - **I want** to collect powers by moving my snake over them,
+    - **So that** I can gain the advantages they offer.
+
+    ---
+
+3. **Apply Power Effects**
+    - **As** a player,
+    - **I want** each collected power to have a unique and temporary effect (e.g., increased speed, temporary invulnerability),
+    - **So that** I can gain an advantage over other players.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** to display a visual indicator when a power is active,
+    - **So that** the player knows they have an active power.
+    
+    ---
+    
+    - **As** the system,
+    - **I want** the power effect to disappear after a specified duration,
+    - **So that** the game remains balanced.
