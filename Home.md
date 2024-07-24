@@ -92,13 +92,3 @@ Many traditional Snake games do not allow player interaction. This multiplayer v
   - Players must be able to collect the powers by moving over them.
   - Each power must have a unique and temporary effect (e.g., increased speed, temporary invulnerability, etc.).
 
-### Leaderboard
-
-**AS A** player,  
-**I WANT** to see a leaderboard,  
-**SO THAT** I can compare my performance with other players.
-
-- **Acceptance Criteria:**
-  - The leaderboard must display players with the highest scores.
-  - Scores must update in real-time.
-
